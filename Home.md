@@ -1,1 +1,4 @@
-Welcome to the project_laser_tag wiki!
+## **Maidstone Hackspace Open Source Lasertag Project**
+
+Information about the project to go here
+
